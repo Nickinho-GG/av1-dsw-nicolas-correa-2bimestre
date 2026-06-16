@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-chess-dark text-chess-white font-sans;
+}
+
+.btn-primary {
+  @apply bg-chess-orange hover:bg-orange-600 text-white font-bold py-2 px-4 rounded transition-colors duration-200;
+}
+
+.btn-secondary {
+  @apply bg-chess-gold hover:bg-yellow-600 text-chess-dark font-bold py-2 px-4 rounded transition-colors duration-200;
+}
+
+.card {
+  @apply bg-[#2A2A2A] rounded-lg shadow-lg overflow-hidden border border-gray-800 hover:border-chess-orange transition-all duration-300;
+}
